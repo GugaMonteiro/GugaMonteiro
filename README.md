@@ -38,9 +38,9 @@ My research interests include climatology, biometeorology, bioclimatology, clima
 - Bachelor's Degree in Information Systems at the UNIESP
 - Bachelor's Degree in Internet Systems at the Paraíba College of Technology (FATEC-PB)
 
-### 📚 Publicações
+### 📚 Publications
 
-#### Artigos em Periódicos
+#### Journal Articles
 
 1. **Rainfall Projections for the Brazilian Legal Amazon: An Artificial Neural Networks First Approach**
    - *Climate*, 2024.
@@ -54,7 +54,7 @@ My research interests include climatology, biometeorology, bioclimatology, clima
    - *Revista Presença Geográfica *, 2020.
    - DOI: [https://doi.org/10.36026/rpgeo.v7i1.5317](https://doi.org/10.36026/rpgeo.v7i1.5317)
 
-#### Perfis Acadêmicos
+#### Academic Profiles
 
 - [ResearchGate](https://www.researchgate.net/profile/Luiz-Augusto-Ferreira-Monteiro?ev=hdr_xprf)
 - [ORCID](https://orcid.org/0000-0003-1026-9866)
